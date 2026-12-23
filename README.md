@@ -27,7 +27,7 @@ Seluruh kelengkapan luaran proyek Tugas Akhir dapat diakses pada tautan berikut:
 
 - **Laporan Akhir:** [LaporanTugasAkhir_L0125012_L0125032_L0125141.pdf](docs/report/LaporanTugasAkhir_L0125012_L0125032_L0125141.pdf)
 - **Slide Presentasi (PPT):** [PPTTugasAkhir_L0125012_L0125032_L0125141.pdf](docs/ppt/PPTTugasAkhir_L0125012_L0125032_L0125141.pdf)
-- **Executable Game:** [Download di GitHub Releases](https://github.com/alicerestituta/oops-i-spilled-the-milk/releases/latest)
+- **Executable Game:** [Download di GitHub Releases](https://github.com/al-dhiif/oops-i-spilled-the-milk/releases/latest)
 
 ---
 
@@ -36,7 +36,7 @@ Seluruh kelengkapan luaran proyek Tugas Akhir dapat diakses pada tautan berikut:
 ### Opsi 1: Download & Mainkan File JAR
 Tidak perlu memasang Maven atau mengompilasi kode sumber:
 1. Pastikan komputer sudah terpasang **Java 21** (atau versi lebih baru).
-2. Unduh file `oops-i-spilled-the-milk-0.1.0-playable.jar` dari halaman **[GitHub Releases](https://github.com/alicerestituta/oops-i-spilled-the-milk/releases/latest)**.
+2. Unduh file `oops-i-spilled-the-milk-0.1.0-playable.jar` dari halaman **[GitHub Releases](https://github.com/al-dhiif/oops-i-spilled-the-milk/releases/latest)**.
 3. Jalankan file:
    - **macOS:** Klik kanan file `.jar` → pilih **Open** → klik **Open** (untuk melewati izin keamanan *Gatekeeper* di awal).
    - **Windows:** Cukup **Double-click** file `.jar`, atau jalankan via Command Prompt:
