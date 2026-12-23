@@ -1,0 +1,7 @@
+target/
+.DS_Store
+.vscode/
+*.log
+
+# Old duplicate project
+oops-i-spilled-the-milk/
